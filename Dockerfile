@@ -1,5 +1,5 @@
 FROM ghcr.io/gitleaks/gitleaks:v8.30.1 AS security
-FROM oven/bun:1.4.4 AS build
+FROM oven/bun:1.4.5 AS build
 WORKDIR /app
 COPY --from=security /usr/bin/gitleaks /usr/local/bin/gitleaks
 COPY package.json bun.lock ./
